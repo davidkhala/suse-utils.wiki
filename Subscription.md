@@ -1,0 +1,1 @@
+[Online Shop](https://www.suse.com/shop/)
