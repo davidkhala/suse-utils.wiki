@@ -12,3 +12,5 @@ And `root` user has no default password
 So we need to go OCI **Console connection** section of Compute to go through the setup wizard (keyboard, timezone, specify root password)
 - Otherwise, direct ssh in will prompt `System is booting up. Unprivileged users are not permitted to log in yet. Please come back later. For technical details, see pam_nologin(8).`
 
+Not ready yet, we cannot ssh into the system until we associate public key with user `root` to `~/.ssh/authorized_keys`
+
