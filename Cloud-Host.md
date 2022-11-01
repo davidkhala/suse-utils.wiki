@@ -10,7 +10,7 @@ Tumbleweed has no default unprivileged user like `opc`. And`root` user has no de
     - Otherwise, direct ssh in will prompt `System is booting up. Unprivileged users are not permitted to log in yet. Please come back later. For technical details, see pam_nologin(8).`
 
 2. Associate public key with user `root` to `~/.ssh/authorized_keys`
-   - Run `curl https://raw.githubusercontent.com/davidkhala/linux-utils/main/ssh.sh | bash -s authorize-key <your public key content>`
+   - Run `curl https://raw.githubusercontent.com/davidkhala/linux-utils/main/ssh.sh | bash -s authorize-key <your public key content>` in OCI Console connection on cloud shell
    - Otherwise, we cannot ssh into the system directly due to OCI Compute bootstrapper cannot process this case. 
 
 
